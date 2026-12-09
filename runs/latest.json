@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-09T05:39:42.986593+00:00",
+  "generated_at": "2026-12-09T19:32:09.939318+00:00",
   "age_minutes": 25,
   "cohort": "samples older than 25 minutes",
-  "decisions": 183425,
+  "decisions": 184425,
   "by_status": {
-    "AMOUNT_MISMATCH": 2973,
-    "MATCHED": 174096,
-    "MISSING_CALLBACK": 2981,
-    "MISSING_SETTLEMENT": 3375
+    "AMOUNT_MISMATCH": 2922,
+    "MATCHED": 175130,
+    "MISSING_CALLBACK": 2973,
+    "MISSING_SETTLEMENT": 3400
   },
-  "match_rate_pct": 94.91,
-  "audit_rows": 185301,
-  "audit_rrns": 183425,
-  "late_corrections": 1876,
+  "match_rate_pct": 94.96,
+  "audit_rows": 186316,
+  "audit_rrns": 184387,
+  "late_corrections": 1929,
   "regressions": 0,
   "false_positives": 0,
   "control_total": {
-    "gross_inr": 400586298.11,
-    "reconciled_inr": 380431969.47,
-    "mismatch_inr": 6363732.41,
-    "outstanding_inr": 7369535.75,
-    "missing_callback_inr": 6421060.48,
+    "gross_inr": 400781553.21,
+    "reconciled_inr": 380727122.87,
+    "mismatch_inr": 6201314.64,
+    "outstanding_inr": 7443542.02,
+    "missing_callback_inr": 6409573.68,
     "difference_inr": -0.0
   },
   "recall": [
     {
       "fault": "AMOUNT_DRIFT",
-      "samples": 632,
-      "final_ok": 632,
-      "initial_ok": 632,
+      "samples": 641,
+      "final_ok": 641,
+      "initial_ok": 641,
       "final_recall_pct": 100.0
     },
     {
       "fault": "DUP_SWITCH",
-      "samples": 664,
-      "final_ok": 664,
-      "initial_ok": 664,
+      "samples": 629,
+      "final_ok": 629,
+      "initial_ok": 629,
       "final_recall_pct": 100.0
     },
     {
       "fault": "LATE_SETTLE",
-      "samples": 662,
-      "final_ok": 662,
+      "samples": 701,
+      "final_ok": 701,
       "initial_ok": 0,
       "final_recall_pct": 100.0
     },
     {
       "fault": "MISSING_CALLBACK",
-      "samples": 660,
-      "final_ok": 660,
-      "initial_ok": 660,
+      "samples": 643,
+      "final_ok": 643,
+      "initial_ok": 643,
       "final_recall_pct": 100.0
     },
     {
       "fault": "MISSING_SETTLE",
-      "samples": 627,
-      "final_ok": 627,
-      "initial_ok": 627,
+      "samples": 675,
+      "final_ok": 675,
+      "initial_ok": 675,
       "final_recall_pct": 100.0
     },
     {
       "fault": "OUT_OF_ORDER",
-      "samples": 673,
-      "final_ok": 673,
-      "initial_ok": 673,
+      "samples": 646,
+      "final_ok": 646,
+      "initial_ok": 646,
       "final_recall_pct": 100.0
     }
   ],
@@ -72,120 +72,120 @@
     "avg_s": "38",
     "p50_s": 26.0,
     "p95_s": 58.0,
-    "n": 175699
+    "n": 175545
   },
   "alerts": [
     {
-      "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:36:00+00:00",
-      "unmatched_rate": "0.2434",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:36:00.000"
+      "merchant_id": "M0094",
+      "window_start": "2026-12-09 19:30:00+00:00",
+      "unmatched_rate": "0.1290",
+      "message": "merchant M0094 unmatched rate breached in window starting 2026-12-09 19:30:00.000"
     },
     {
       "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:34:00+00:00",
-      "unmatched_rate": "0.2391",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:34:00.000"
-    },
-    {
-      "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:32:00+00:00",
-      "unmatched_rate": "0.2426",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:32:00.000"
-    },
-    {
-      "merchant_id": "M0179",
-      "window_start": "2026-12-09 05:30:00+00:00",
-      "unmatched_rate": "0.1136",
-      "message": "merchant M0179 unmatched rate breached in window starting 2026-12-09 05:30:00.000"
-    },
-    {
-      "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:30:00+00:00",
-      "unmatched_rate": "0.2324",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:30:00.000"
-    },
-    {
-      "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:28:00+00:00",
-      "unmatched_rate": "0.2357",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:28:00.000"
-    },
-    {
-      "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:26:00+00:00",
+      "window_start": "2026-12-09 19:30:00+00:00",
       "unmatched_rate": "0.2408",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:26:00.000"
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:30:00.000"
+    },
+    {
+      "merchant_id": "M0090",
+      "window_start": "2026-12-09 19:28:00+00:00",
+      "unmatched_rate": "0.1053",
+      "message": "merchant M0090 unmatched rate breached in window starting 2026-12-09 19:28:00.000"
     },
     {
       "merchant_id": "M0001",
-      "window_start": "2026-12-09 05:24:00+00:00",
-      "unmatched_rate": "0.2384",
-      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 05:24:00.000"
+      "window_start": "2026-12-09 19:28:00+00:00",
+      "unmatched_rate": "0.2354",
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:28:00.000"
     },
     {
-      "merchant_id": "M0093",
-      "window_start": "2026-12-09 05:22:00+00:00",
-      "unmatched_rate": "0.1333",
-      "message": "merchant M0093 unmatched rate breached in window starting 2026-12-09 05:22:00.000"
+      "merchant_id": "M0001",
+      "window_start": "2026-12-09 19:26:00+00:00",
+      "unmatched_rate": "0.2393",
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:26:00.000"
     },
     {
-      "merchant_id": "M0051",
-      "window_start": "2026-12-09 05:22:00+00:00",
-      "unmatched_rate": "0.1087",
-      "message": "merchant M0051 unmatched rate breached in window starting 2026-12-09 05:22:00.000"
+      "merchant_id": "M0001",
+      "window_start": "2026-12-09 19:24:00+00:00",
+      "unmatched_rate": "0.2380",
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:24:00.000"
+    },
+    {
+      "merchant_id": "M0082",
+      "window_start": "2026-12-09 19:24:00+00:00",
+      "unmatched_rate": "0.1081",
+      "message": "merchant M0082 unmatched rate breached in window starting 2026-12-09 19:24:00.000"
+    },
+    {
+      "merchant_id": "M0001",
+      "window_start": "2026-12-09 19:22:00+00:00",
+      "unmatched_rate": "0.2323",
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:22:00.000"
+    },
+    {
+      "merchant_id": "M0001",
+      "window_start": "2026-12-09 19:20:00+00:00",
+      "unmatched_rate": "0.2294",
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:20:00.000"
+    },
+    {
+      "merchant_id": "M0001",
+      "window_start": "2026-12-09 19:18:00+00:00",
+      "unmatched_rate": "0.2407",
+      "message": "merchant M0001 unmatched rate breached in window starting 2026-12-09 19:18:00.000"
     }
   ],
   "merchants": [
     {
       "merchant_id": "M0001",
-      "txns": 17886,
-      "unmatched_pct": "20.63"
+      "txns": 17808,
+      "unmatched_pct": "20.19"
     },
     {
-      "merchant_id": "M0066",
-      "txns": 352,
-      "unmatched_pct": "3.69"
+      "merchant_id": "M0096",
+      "txns": 369,
+      "unmatched_pct": "4.61"
     },
     {
-      "merchant_id": "M0124",
-      "txns": 386,
-      "unmatched_pct": "3.63"
-    },
-    {
-      "merchant_id": "M0171",
-      "txns": 344,
-      "unmatched_pct": "3.49"
-    },
-    {
-      "merchant_id": "M0046",
-      "txns": 373,
-      "unmatched_pct": "3.49"
-    },
-    {
-      "merchant_id": "M0042",
-      "txns": 345,
-      "unmatched_pct": "3.48"
-    },
-    {
-      "merchant_id": "M0086",
+      "merchant_id": "M0188",
       "txns": 351,
-      "unmatched_pct": "3.42"
+      "unmatched_pct": "4.56"
     },
     {
-      "merchant_id": "M0056",
-      "txns": 364,
-      "unmatched_pct": "3.30"
+      "merchant_id": "M0015",
+      "txns": 348,
+      "unmatched_pct": "4.31"
     },
     {
-      "merchant_id": "M0190",
-      "txns": 367,
-      "unmatched_pct": "3.27"
+      "merchant_id": "M0022",
+      "txns": 333,
+      "unmatched_pct": "3.60"
     },
     {
-      "merchant_id": "M0091",
-      "txns": 308,
-      "unmatched_pct": "3.25"
+      "merchant_id": "M0187",
+      "txns": 306,
+      "unmatched_pct": "3.59"
+    },
+    {
+      "merchant_id": "M0037",
+      "txns": 343,
+      "unmatched_pct": "3.50"
+    },
+    {
+      "merchant_id": "M0146",
+      "txns": 321,
+      "unmatched_pct": "3.43"
+    },
+    {
+      "merchant_id": "M0009",
+      "txns": 332,
+      "unmatched_pct": "3.31"
+    },
+    {
+      "merchant_id": "M0089",
+      "txns": 335,
+      "unmatched_pct": "3.28"
     }
   ],
   "statuses": [

@@ -1,14 +1,5 @@
 [
   {
-    "generated_at": "2026-11-28T00:18:12.439135+00:00",
-    "decisions": 184865,
-    "match_rate_pct": 94.87,
-    "recall_overall_pct": 100.0,
-    "late_corrections": 1818,
-    "false_positives": 0,
-    "regressions": 0
-  },
-  {
     "generated_at": "2026-11-28T08:23:43.128182+00:00",
     "decisions": 183251,
     "match_rate_pct": 95.07,
@@ -446,6 +437,15 @@
     "match_rate_pct": 94.94,
     "recall_overall_pct": 100.0,
     "late_corrections": 1773,
+    "false_positives": 0,
+    "regressions": 0
+  },
+  {
+    "generated_at": "2026-12-19T23:35:07.514361+00:00",
+    "decisions": 185648,
+    "match_rate_pct": 94.95,
+    "recall_overall_pct": 100.0,
+    "late_corrections": 1837,
     "false_positives": 0,
     "regressions": 0
   }
